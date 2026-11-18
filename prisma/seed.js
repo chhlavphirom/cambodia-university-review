@@ -36,7 +36,7 @@ async function main() {
     7: "/universities/rufa.png",
     8: "/universities/ubb.png",
     9: "/universities/npic.png",
-    10: null, // NMU logo not available yet
+    10:"/universities/nmu.png",
     11: "/universities/uk.png",
     12: "/universities/nuck.png",
     13: "/universities/norton.png",
