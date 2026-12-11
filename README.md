@@ -1,38 +1,25 @@
-# Cambodia University Review (CUR)
+# Cambodia University Review
 
-A Next.js starter website for exploring higher-education institutions in Cambodia.
+A web platform that helps students explore and discover universities in Cambodia.
 
-## Included
-- Responsive homepage
-- University directory with search, province, and institution-type filters
-- University detail pages
-- About page
-- Login and registration UI placeholders
-- Starter university dataset
-- Prisma schema for PostgreSQL
-- Reusable components and TypeScript types
+## Features
+- Browse Cambodian universities.
+- Search and filter university information.
+- View university profiles and details.
+- Responsive design for desktop and mobile.
 
-## Requirements
-- Node.js 20.9 or newer
-- npm
+## Tech Stack
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Prisma
+- PostgreSQL
 
-## Run locally
+## Getting Started
+
 ```bash
+git clone https://github.com/chhlavphirom/cambodia-university-review.git
+cd cambodia-university-review
 npm install
 npm run dev
-```
-Open http://localhost:3000
-
-## Optional database setup
-1. Install/start PostgreSQL.
-2. Copy `.env.example` to `.env` and update `DATABASE_URL`.
-3. Run:
-```bash
-npm run db:generate
-npm run db:push
-```
-
-The current pages use local starter data. Authentication, submitting reviews, and database persistence are not implemented yet.
-
-## Data note
-University names, locations, types, and founding years are starter content for development, not a verified official national registry. Confirm each institution's current status and historical details with official sources before publishing. A `null` founding year means it has not been entered.
